@@ -22,3 +22,4 @@ peerDependencyRules:
 overrides:
   # CVE-2026-118764 (fixed in minimatch 11.0.1); typescript-eslint still asks for minimatch 10.
   '@typescript-eslint/typescript-estree>minimatch': ^11.0.1
+  'cross-spawn@7': 7.1.1
